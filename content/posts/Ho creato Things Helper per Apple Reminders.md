@@ -7,7 +7,7 @@ description: "Un piccolo progetto del weekend"
 
 ![Reminders Helper](/posts/remhelp.png)
 
-**[Things](https://culturedcode.com/things/)** è una delle app più belle e curate al mondo. Usarla è sempre un piacere, e lo testimonia anche il [riconoscimento che gli ha conferito nel 2026 Apple](https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/). Si tratta, tuttavia, di un'app ferma da un bel po' di tempo: mancano allegati, condivisione online dei promemoria e reminder basati sulla posizione. 
+**[Things](https://culturedcode.com/things/)** è una delle app più belle e curate al mondo. Usarla è sempre un piacere, e lo testimonia anche il [riconoscimento che le ha conferito nel 2026 Apple](https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/). Si tratta, tuttavia, di un'app ferma da un bel po' di tempo: mancano allegati, condivisione online dei promemoria e reminder basati sulla posizione. 
 
 Nel periodo in cui Cultured Code si sedeva un po' sugli allori, Apple ha migliorato di molto la sua app Promemoria, che in termini di design ha ancora molto da imparare da Things, ma come funzionalità è davvero top: supporta allegati, promemoria basati sulla posizione, condivisione online e perfino le tabelle Kanban.
 
